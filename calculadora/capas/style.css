@@ -1,0 +1,90 @@
+/*CAPA DE PRESENTACION */
+
+/* Estilos del body algo generales. Centrado y fondo */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(252, 244, 244);
+    display: flex;
+    justify-content: center; /* Centra de manera horizontal */
+    align-items: center; /* centra de manera vertical*/
+    height: 100vh; /* Básicamente la altura total de la ventana */
+    margin: 0;
+    background-image: url('tralalero.webp'); /*Imagen para el fondo*/
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Contenedor principal. Lo relevante está aquí adentro*/
+.container {
+    background-color: rgba(240, 248, 255, 0.295);
+    padding: 2rem;
+    border-radius: 67px;
+    box-shadow: 0 4px 15px 0 rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+/* Encabezados centrados y con espaciado */
+h1 {
+    color: #000000;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+h2 {
+    color: #000000;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Los campos de entrada de información */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* El diseño del botón que activa el evento de sumar */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(197, 237, 168);
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: background-color 0.3s ease; /* Transición suave */
+    margin-top: 10px;
+    box-shadow: 0 0 3px rgba(10, 150, 73, 0.386);
+}
+
+/* Con esto se puede hacer el efecto de cambio de color al pasar el mouse*/
+button:hover {
+    background-color: rgb(155, 214, 97);
+}
+
+/* Y con este el efecto de que el boton realmente se esté presionando */
+button:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 5px rgba(10, 150, 73, 0.386);
+}
+
+/* Diseño sencillo para hacer notar el resultado de la suma */
+#resultado {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: rgb(2, 46, 79);
+}

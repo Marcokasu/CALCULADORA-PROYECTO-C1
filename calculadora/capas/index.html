@@ -1,0 +1,41 @@
+<!-- CAPA DE PRESENTACIÓN -->
+
+<!DOCTYPE html>
+<html lang="es">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULADORA</title>
+    
+    <!-- Enlace al favicon de la app -->
+    <link rel="icon" type="image/x-icon" href="icon2.png">
+    <!-- Enlace a la hoja de estilos CSS (Capa de Presentación) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="ejemplo">Ejemplo basico</h1>
+        <h2>Suma de numeros</h2>
+        
+        <!-- 🗣️1.-FLUJO DE EJECUCiON: El usuario ingresa los numeros en los campos con id "num1" y "num2" (Por ejemplo 6 para num1 y 7 para num2) -->
+        <!-- primer campo de entrada (input) con "num1" por id. Se usa en la capa lógica -->
+        <input type="number" id="num1" placeholder="Numero 1">
+        
+        <!-- segundo campo de entrada (input) con "num2" por id. Se usa en la capa lógica -->
+        <input type="number" id="num2" placeholder="Numero 2">
+        
+        <!-- 🗣️2.-FLUJO DE EJECUCION: El usuario hace clic en el botón SUMAR (FLUJO CONTINÚA EN ARCHIVO logica.js)-->
+        <!-- Un botón que activa el evento de la función sumar en el archivo logica.js -->
+        <button onclick="sumar()"><strong>SUMAR</strong></button>
+        
+        <!-- Parte donde se muestra el resultado de la función sumar. Esta parte lógica se realiza en el archivo de logica.js-->
+        <p id="resultado"></p>
+    </div>
+    
+    <!-- Scripts cargados en orden. datos.js y despúes logica.js-->
+    <script src="datos.js"></script> 
+    <script src="logica.js"></script>
+</body>
+</html>
